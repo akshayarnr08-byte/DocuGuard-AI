@@ -156,12 +156,27 @@ python -m pytest -v
 
 ## 14. Screenshots
 
-> Place screenshots captured from your local run inside `assets/` and update the links below.
+14. Application Screenshots
 
-- **Home Dashboard:** `![Home Dashboard](assets/screenshot_home.png)` *(placeholder)*
-- **Document Analysis & ELA View:** `![Document Analysis](assets/screenshot_analysis.png)` *(placeholder)*
-- **Copy-Move & Feature Table:** `![Copy-Move Detection](assets/screenshot_copymove.png)` *(placeholder)*
-- **Model Performance Page:** `![Model Performance](assets/screenshot_performance.png)` *(placeholder)*
+1. Home Dashboard
+
+"Home Dashboard" (screenshots/home.png)
+
+2. Document Analysis
+
+"Document Analysis - Upload" (screenshots/analysis-1.png)
+
+"Document Analysis - Results" (screenshots/analysis-2.png)
+
+3. Error Level Analysis (ELA)
+
+"ELA Heatmap" (screenshots/ela.png)
+
+4. Model Performance
+
+"Model Performance" (screenshots/performance-1.png)
+
+"Model Evaluation" (screenshots/performance-2.png)
 
 ## 15. Limitations
 - **Synthetic Training Data:** The Random Forest classifier is trained on synthetic document templates and simulated manipulations rather than real-world forged documents.
