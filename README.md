@@ -156,27 +156,25 @@ python -m pytest -v
 
 ## 14. Screenshots
 
-14. Application Screenshots
+### 1. Home Dashboard
 
-1. Home Dashboard
+![Home Dashboard](screenshots/home.png)
 
-"Home Dashboard" (screenshots/home.png)
+### 2. Document Analysis
 
-2. Document Analysis
+![Document Analysis - Upload](screenshots/analysis-1.png)
 
-"Document Analysis - Upload" (screenshots/analysis-1.png)
+![Document Analysis - Results](screenshots/analysis-2.png)
 
-"Document Analysis - Results" (screenshots/analysis-2.png)
+### 3. Error Level Analysis (ELA)
 
-3. Error Level Analysis (ELA)
+![ELA Heatmap](screenshots/ela.png)
 
-"ELA Heatmap" (screenshots/ela.png)
+### 4. Model Performance
 
-4. Model Performance
+![Model Performance](screenshots/performance-1.png)
 
-"Model Performance" (screenshots/performance-1.png)
-
-"Model Evaluation" (screenshots/performance-2.png)
+![Model Evaluation](screenshots/performance-2.png)
 
 ## 15. Limitations
 - **Synthetic Training Data:** The Random Forest classifier is trained on synthetic document templates and simulated manipulations rather than real-world forged documents.
