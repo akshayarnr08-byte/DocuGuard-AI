@@ -1,0 +1,41 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated dataset images and large intermediate files
+dataset/images/
+dataset/train/
+dataset/test/
+dataset/*.csv
+!dataset/README.md
+
+# Trained model binaries (reproducible via model_training.py)
+models/*.joblib
+models/*.pkl
+models/*.json
+!models/README.md
+
+# Temporary uploads & output artifacts
+temp_uploads/
+reports/
+*.pdf
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
